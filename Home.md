@@ -6,3 +6,8 @@
 * [Requerimientos](Requerimientos)
 * [Casos de Uso](Casos-de-Uso)
 * [Historias de usuario](Historia-de-usuario)
+--------
+#### Diseño UML de la solucion
+* [Diseño UML de la solucion](Diseño-UML-de-la-solucion)
+--------
+#### Formatos
