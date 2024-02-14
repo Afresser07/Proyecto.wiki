@@ -1,4 +1,4 @@
-####Proyecto de Ing Software
+#Proyecto de Ing Software
 -------------------------------
 | Integrantes | Correo | Rol |
 -------------------------------
