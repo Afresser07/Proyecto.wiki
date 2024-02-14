@@ -1,5 +1,3 @@
-Welcome to the Proyecto wiki!
-
 | Nombre | Correo | Funcion|
 |---------|--------|--------|
 | Julian David Avila |javilac8@ucentral.edu.co| Desarrollador |
