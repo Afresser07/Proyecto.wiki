@@ -1,6 +1,3 @@
-Para adaptar el enunciado proporcionado al formato requerido para la gestión de calificaciones de un semestre para un docente y sus estudiantes, se puede realizar de la siguiente manera:
-
-### Descripción del sistema:
 El Docente Uchi Ta necesita una aplicación para gestionar las calificaciones de su semestre, así como las materias asignadas. El sistema está diseñado para administrar tres cortes de evaluación con ponderaciones de 30, 30 y 40 puntos, respectivamente. Cada corte tiene una fecha programada, y el docente solo puede modificar las calificaciones tres días después de la fecha límite establecida.
 
 ### Funcionalidades del sistema:
