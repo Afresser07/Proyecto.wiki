@@ -1,4 +1,4 @@
 |Código|Descripción|Rol|Usuario Funcional|
 |---------|----------|---------|-------------|
-|RQ-01|Guardar la información de los estudiantes sobre las calificaciones sobre las actividades dentro de las asignaturas. Para ello se guarda la información para tener monitoreo y control sobre esto, se querrá realizar modificaciones en las notas por lo que se requiere mantener una actualización constante sobre el proyecto; Manteniendo la información de cada calificación por estudiante.| | |
-|RQ-02|Cuando Julian decida ver las notas que tiene hasta el momento en el corte del semestre. Para ello Julián debe estar loggeado con anterioridad, por medio de su correo electrónico y su contraseña privada| | |
+|RQ-01|Guardar la información de los estudiantes sobre las calificaciones sobre las actividades dentro de las asignaturas. Para ello se guarda la información para tener monitoreo y control sobre esto, se querrá realizar modificaciones en las notas por lo que se requiere mantener una actualización constante sobre el proyecto; Manteniendo la información de cada calificación por estudiante.| |Julián|
+|RQ-02|Cuando el docente Uchi Ta decida ver las notas que tiene hasta el momento en el corte del semestre. Para ello el docente debe estar loggeado con anterioridad, por medio de su correo electrónico y su contraseña privada| |Julián|
