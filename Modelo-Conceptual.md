@@ -13,3 +13,12 @@
 
 
 ![Captura de pantalla 2024-02-22 191404](https://github.com/Afresser07/Proyecto/assets/129410126/b49f8b26-0fd6-4253-a8cd-c52f9e97ee05)
+
+
+|Concepto|Descripción|Observaciones|
+|---------|---------|----------|
+|Estudiante|Son todo los Estudiantes de las Materias| |
+|Profesor|Son los profesores que usaran el sistema| |
+|Actividad|Son las actividades que se agregaran a cada Materia| |
+|Materia|Es donde el profesor subirá todo lo correspondiente a la Materia| |
+|Nota|Son las notas que el estudiante tendrá en cada Materia, para cada actividad de cada corte | |
