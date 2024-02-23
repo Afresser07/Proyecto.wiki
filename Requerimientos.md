@@ -1,7 +1,7 @@
 |Código|Descripción|Rol|Usuario Funcional|
 |---------|----------|---------|-------------|
 |RQ-01|Se requiere guardar la información de los estudiantes (nombre, código, correo del estudiante y calificaciones de la asignatura seleccionada por el maestro o el mismo estudiante). Para ello se necesita guardar la información para tener monitoreo y control sobre todos los datos.|Profesor Estudiante| |
-|RQ-02|Se querrá realizar agregar, eliminar y/o modificar las notas y/o actividades por lo que se requiere que base de datos pueda actualizar los cambios sobre la información del estudiante.|Profesor| |
+|RQ-02|Se querrá realizar agregar, eliminar y/o modificar las notas y/o actividades por lo que se requiere que la base de datos pueda actualizar los cambios sobre la información del estudiante.|Profesor| |
 |RQ-03|Cuando el docente Uchi Ta decida ver las notas que tiene hasta el momento en el corte del semestre, el docente debe ingresar en la página con anterioridad, por medio de su correo electrónico y su contraseña privada (todo esto con conexión segura). Mismo caso en el estudiante|Profesor Estudiante| |
 |RQ-04|Para modificación de notas y/o actividades se debe tener en cuenta las fechas, esto debido a que se cuenta con un tiempo determinado para agregar, eliminar o modificar las calificaciones y/o actividades del estudiante (Este tiempo va de acuerdo a la duración de cada corte).|Profesor||
 |RQ-05|Para los estudiantes, se debe visualizar todos los cambios que realice el profesor encargado de la asignatura (las notas y las actividades).|Estudiante| |
