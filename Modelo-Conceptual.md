@@ -1,4 +1,7 @@
 
+**CONSOLIDADO**
+
+**DIAGRAMA DE CLASES LINDA**
 
 ![Screenshot 2024-02-22 172400](https://github.com/Afresser07/Proyecto/assets/159496441/0944cc10-29e8-4730-bda4-08c5a22ec90b)
 
@@ -11,6 +14,7 @@
 |Calificación|Son las notas que el estudiante obtiene por actividad por corte en el semestre| |
 
 
+**DIAGRAMA DE CLASES JULIÁN**
 
 ![Captura de pantalla 2024-02-22 191404](https://github.com/Afresser07/Proyecto/assets/129410126/b49f8b26-0fd6-4253-a8cd-c52f9e97ee05)
 
