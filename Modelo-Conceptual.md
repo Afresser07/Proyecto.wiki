@@ -1,6 +1,9 @@
 
 **CONSOLIDADO**
 
+![Diagrama_ing](https://github.com/Afresser07/Proyecto/assets/159496441/7cc10729-7a14-4c37-bcad-90bd9542de21)
+
+
 **DIAGRAMA DE CLASES LINDA RAMÍREZ**
 
 ![Screenshot 2024-02-22 172400](https://github.com/Afresser07/Proyecto/assets/159496441/0944cc10-29e8-4730-bda4-08c5a22ec90b)
