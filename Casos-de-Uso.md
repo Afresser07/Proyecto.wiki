@@ -1,10 +1,12 @@
 |Código|Nombre|Prioridad|
 |----------|---------|---------|
-|[CU01](CU01)|Registrar profesor y estudiante|Alta|
-|[CU02](CU02)|Iniciar sesión profesor y estudiante|Alta|
-|[CU03](CU03)|Modificar calificaciones|Alta|
-|[CU04](CU04)|Crear asignaturas|Media|
-|[CU05](CU05)|Crear actividades|Media|
-|[CU06](CU06)|Calcular promedio del corte y semestre|Alta|
-|[CU07](CU07)|Gestionar fechas límite de calificación|Alta|
-|[CU08](CU08)|Contabilizar puntos|Alta|
+|[CU01](CU01)|Registrar profesor|Alta|
+|[CU02](CU02)|Registrar estudiante|Alta|
+|[CU03](CU03)|Iniciar sesión profesor|Alta|
+|[CU04](CU04)|Iniciar sesión estudiante|Alta|
+|[CU05](CU05)|Modificar calificaciones|Alta|
+|[CU06](CU06)|Crear asignaturas|Media|
+|[CU07](CU07)|Crear actividades|Media|
+|[CU08](CU08)|Calcular promedio del corte y semestre|Alta|
+|[CU09](CU0)|Gestionar fechas límite de calificación|Alta|
+|[CU010](CU010)|Contabilizar puntos|Alta|
