@@ -9,4 +9,4 @@
 |[CU07](CU07)|Crear actividades|Media|
 |[CU08](CU08)|Calcular promedio del corte y semestre|Alta|
 |[CU09](CU0)|Gestionar fechas límite de calificación|Alta|
-|[CU010](CU010)|Contabilizar puntos|Alta|
+|[CU10](CU10)|Contabilizar puntos|Alta|
