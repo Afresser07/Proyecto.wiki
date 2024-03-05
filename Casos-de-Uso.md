@@ -7,7 +7,7 @@
 |[CU05](CU05)|Modificar calificaciones|Alta|
 |[CU06](CU06)|Crear asignaturas|Media|
 |[CU07](CU07)|Crear actividades|Media|
-|[CU08](CU08)|Calcular promedio del corte|Alta|
-|[CU09](CU09)|Calcular promedio del semestre|Alta|
+|[CU08](CU08)|Calcular total del corte|Alta|
+|[CU09](CU09)|Calcular total del semestre|Alta|
 |[CU10](CU11)|Gestionar fechas límite de calificación|Alta|
 |[CU12](CU12)|Contabilizar puntos|Alta|
