@@ -9,5 +9,5 @@
 |[CU07](CU07)|Crear actividades|Media|
 |[CU08](CU08)|Calcular total del corte|Alta|
 |[CU09](CU09)|Calcular total del semestre|Alta|
-|[CU10](CU11)|Gestionar fechas límite de calificación|Alta|
+|[CU10](CU10)|Gestionar fechas límite de calificación|Alta|
 |[CU11](CU11)|Contabilizar puntos|Alta|
