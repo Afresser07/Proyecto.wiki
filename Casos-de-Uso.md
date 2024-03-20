@@ -11,3 +11,4 @@
 |[CU09](CU09)|Calcular total del semestre|Alta|
 |[CU10](CU10)|Gestionar fechas límite de calificación|Alta|
 |[CU11](CU11)|Contabilizar puntos|Alta|
+|[CU12](CU12)|Visualizar Calificaciones|Alta|
