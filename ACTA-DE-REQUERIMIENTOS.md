@@ -1,3 +1,7 @@
+
+[Acta de Requerimientos Grupo 6.pdf](https://github.com/Afresser07/Proyecto/files/14706173/Acta.de.Requerimientos.Grupo.6.pdf)
+
+
 `**Acta de requerimientos para el proyecto gestionador de actividades de clase - notas para el docente Uchi Ta**`
 
 21/03/2024
@@ -32,10 +36,7 @@ El presente documento tiene como objetivo establecer el registro de los requerim
 
 9. El sistema debe permitir que el profesor que ha creado una asignatura pueda crear y gestionar actividades dentro de esa asignatura. Esta funcionalidad permite al profesor diseñar y asignar tareas específicas para evaluar el progreso de los estudiantes en la asignatura. Al crear una actividad, el profesor debe poder especificar nombre de la actividad, fecha de creación de la actividad y puntos o valor asignado a la actividad. Además, el sistema debe validar que el profesor pueda realizar los cambios teniendo en cuenta la fecha de inicio y final del corte. Una vez creada, la actividad debe estar asociada automáticamente con la asignatura correspondiente y estar disponible para los estudiantes inscritos en esa asignatura, y así las actividades creadas por el profesor deben ser visibles para los estudiantes inscritos en la asignatura.
 
-
-
-[Acta de Requerimientos Grupo 10.docx.pdf](https://github.com/Afresser07/Proyecto/files/14706149/Acta.de.Requerimientos.Grupo.10.docx.pdf)
-
+![Screenshot 2024-03-21 144145](https://github.com/Afresser07/Proyecto/assets/159496441/d4ec7590-38c1-4b80-a1dd-ffc53b3e6356)
 
 
 
