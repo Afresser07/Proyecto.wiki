@@ -1,1 +1,2 @@
-![Diagrama clases ing Software](https://github.com/Afresser07/Proyecto/assets/159496441/c2ee24ae-6296-4113-bd19-34a484f2e7d6)
+
+![Diagrama clases ing Software](https://github.com/Afresser07/Proyecto/assets/159496441/85fb26a0-9763-462f-83d2-b0a73716e235)
