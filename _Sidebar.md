@@ -7,6 +7,7 @@
 * [Casos de Uso](Casos-de-Uso)
 --------
 #### Diseño UML de la solucion
+* [Estilo De Trabajo](Estilo-De-Trabajo)
 * [Diagrama casos de uso (Primer nivel)](Diagrama-casos-de-uso-(Primer-nivel))
 * [Diagrama de clases](Diagrama-de-clases)
 * [Diagrama de secuencias](Diagrama-de-secuencias)
