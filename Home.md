@@ -4,6 +4,8 @@
 | Linda Michell Ramirez | lramirezd2@ucentral.edu.co| Desarrollador |
 | Giovanny Alexander Briceño | gbricenor@ucentral.edu.co | Asesor |
 
+
+
 Estilo De Trabajo
 
 
