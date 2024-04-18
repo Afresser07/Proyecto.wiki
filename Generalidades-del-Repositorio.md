@@ -8,8 +8,8 @@
 |Nombre|Propósito|
 |---|---|
 |master| Rama que contiene los cambios y funcionalidades finales para el cliente.|
-|produccion| Rama que contiene la edición confiable del desarrollo inicial.| 
-|develop (preproduccion)| Rama donde se implementan los cambios de los dessarrolladores por cada feature.|
+|release| Rama que contiene la edición confiable del desarrollo inicial.| 
+|develop| Rama donde se implementan los cambios de los dessarrolladores por cada feature.|
 |feature/CF01|Rama en la se implementará el desarrollo del caso de uso 1.|
 |feature/CF02|Rama en la se implementará el desarrollo del caso de uso 2. |
 |feature/CF03|Rama en la se implementará el desarrollo del caso de uso 3. |
@@ -25,8 +25,8 @@
 |feature/CF13|Rama en la se implementará el desarrollo del caso de uso 13.|
 
 
-## Flujo De Trabajo: GitLab Flow
-![image](https://github.com/Afresser07/Proyecto/assets/159496441/f0fe1c26-a851-4334-9947-b236940d7726)
+## Flujo De Trabajo: Gitflow
+![image](https://github.com/Afresser07/Proyecto/assets/159496441/d8debdb6-9b7a-4642-bef3-073a3e055e66)
 
 # ACUERDOS:
 |Acción|Quién|Cuándo|Dónde|
@@ -45,7 +45,7 @@
 |Commit en feature/CF12|Julián David Ávila Calderón|Actualizar la rama feature / CF12 que corresponde al desarrollo del caso de uso CU11, se marcará con commit feature / CF12: "Commit para (mencionar la acción [Actualizar, Adicionar o Eliminar]) las funciones del caso CU12: (nombre del caso), siendo lo siguiente: (mencionar lo codificado) "; en caso de que las pruebas unitarias locales sean ok, colocar (Verde) y en caso de falla (Rojo)|Julián David Ávila Calderón|Actualizar la rama feature / CF12 que corresponde al desarrollo del caso de uso CU12, se marcará con commit feature / CF12|Repositorio en feature/CF12|
 |Commit en feature/CF13|Julián David Ávila Calderón|Actualizar la rama feature / CF13 que corresponde al desarrollo del caso de uso CU13, se marcará con commit feature / CF13: "Commit para (mencionar la acción [Actualizar, Adicionar o Eliminar]) las funciones del caso CU13: (nombre del caso), siendo lo siguiente: (mencionar lo codificado) "; en caso de que las pruebas unitarias locales sean ok, colocar (Verde) y en caso de falla (Rojo)|Linda Michell Ramírez Delgado|Actualizar la rama feature / CF13 que corresponde al desarrollo del caso de uso CU13, se marcará con commit feature / CF13|Repositorio en feature/CF13|
 |Merge Develop|Pipeline|Se contruye el pipeline que fusiona adecuadamente las características de cada historia.| repositorio develop|
-|Merge produccion|Pipeline|Se realiza el merge desde develop, ejecutando test y crea produccion|repositorio produccion|
+|Merge release|Pipeline|Se realiza el merge desde develop, ejecutando test y crea release|repositorio release|
 |Merge master|Pipeline|Con el uso del Pipeline de release se realiza el merge desde la rama release a main|master|
 |Conflictos features|Desarrolladores|En caso de conflictos al realizar commit y merge (pipeline), se resuelve local y se realiza un nuevo commit CONFLICTO merge|feature/*|
 |Resolver bug|Desarrolladores|Realizar checkout a nueva branch basado en develop para resolver bugs|bugfix/*|
