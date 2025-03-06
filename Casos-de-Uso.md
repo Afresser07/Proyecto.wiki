@@ -1,6 +1,6 @@
 |Código|Nombre|Prioridad|
 |----------|---------|---------|
-|[CU01](CU01)|Registrar profesor|Alta|
+|(CU01)|Registrar profesor|Alta|
 |[CU02](CU02)|Registrar estudiante|Alta|
 |[CU03](CU03)|Iniciar sesión profesor|Alta|
 |[CU04](CU04)|Iniciar sesión estudiante|Alta|
